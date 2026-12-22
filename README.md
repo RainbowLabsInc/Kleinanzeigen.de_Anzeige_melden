@@ -24,6 +24,8 @@ Melden kann man sie, aber dafür muss man jede Anzeige öffnen, nach unten scrol
 
 **Dieses Userscript setzt einen „Melden“-Button direkt neben den Preis jeder Anzeige in der Übersicht.** Ein Klick öffnet ein kleines Menü direkt am Button. Dort wählst du einen **Baustein** (Grund und fertiger Text), passt den Text bei Bedarf an, bestätigst und meldest. Es öffnet sich kein Fenster, und deine Suchergebnisse bleiben unverändert offen. Für alle anderen Gründe öffnet ein Link den **offiziellen Melden-Dialog** in einem kleinen Fenster.
 
+> **Lieber alles in einem?** Die Variante „Bausteine“ steckt unverändert auch im [Superscript](https://github.com/RainbowLabsInc/Kleinanzeigen.de_Superscript), zusammen mit [Nutzer ausblenden](https://github.com/RainbowLabsInc/Kleinanzeigen.de-User_ausblenden), Preisverlauf, gespeicherten Suchen, Stichwortfilter sowie Export & Import. Wenn du es installierst, deaktiviere dieses Einzel-Script; Bausteine und „Gemeldet“-Markierungen bleiben erhalten.
+
 <p align="center">
   <img src="assets/vorschau-menue.png" alt="Melden-Menü in der Übersicht mit Bausteinen, Nachricht, Name und Bestätigung" width="424">
   <br><sub>Das Melden-Menü direkt in der Übersicht (Darstellung an einer nachgebauten Seite).</sub>
